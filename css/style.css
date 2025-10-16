@@ -1,0 +1,946 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bitter:ital,wght@0,300;1,300&family=Freckle+Face&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Noto+Sans+Symbols:wght@700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  max-width: 1920px;
+  overflow-x: hidden;
+}
+body {
+  width: 100%;
+  background-color: #aa560d;
+}
+/*<<-HOME-->>*/
+/*HEROIMAGE1*/
+
+#heroimage1 {
+  height: 990px;
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.54), rgba(0, 0, 0, 0.191)),
+    url(/imagesdiseño/caballo.jpg);
+  background-size: 130rem;
+  background-position: center;
+
+  background-repeat: no-repeat;
+  transition: opacity 5s ease-in-out;
+}
+/*HEROIMAGE1*/
+/*HEADER*/
+#tituloEncabezado {
+  text-align: center;
+  text-shadow: #fff 0.2rem 0rem 0.5rem;
+
+  font-size: 7rem;
+  font-weight: 900;
+  font-family: 'Inter', serif;
+  font-style: normal;
+
+  position: relative;
+  top: 313px;
+  animation: pumpeo 3s ease 0s normal none;
+  z-index: 1;
+}
+#subtituloEncabezado {
+  text-align: center;
+  text-shadow: #fff 0.1rem 0rem 0.2rem;
+  font-size: 2rem;
+  font-weight: 900;
+  font-family: 'Inter', serif;
+  font-style: normal;
+  letter-spacing: 1.5rem;
+  z-index: 1;
+  position: relative;
+  top: 330px;
+  animation: aparicion 4s ease 0s 1 normal forwards;
+}
+
+/*Animacion*/
+@keyframes pumpeo {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes aparicion {
+  0% {
+    transform: translateX(0);
+    display: none;
+  }
+  25% {
+    transform: translateX(0);
+    display: none;
+  }
+  75% {
+    transform: translateX(-15.5rem);
+    display: none;
+  }
+  85% {
+    transform: translateX(18rem);
+  }
+  100% {
+    transform: translateX(4rem);
+  }
+}
+
+@keyframes meneito {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  10%,
+  30%,
+  50%,
+  70% {
+    transform: translateY(-8px);
+  }
+
+  20%,
+  40%,
+  60% {
+    transform: translateY(8px);
+  }
+
+  80% {
+    transform: translateY(6.4px);
+  }
+
+  90% {
+    transform: translateY(-6.4px);
+  }
+}
+/*Animacion*/
+
+/*HEADER*/
+/*NAV*/
+#cabecera {
+  width: 100%;
+
+  height: 151px;
+  background: #709c59;
+  position: fixed;
+  top: 0px;
+  z-index: 2;
+  transition: top 1.5s ease, height 1.5s ease;
+}
+#logo {
+  object-fit: contain;
+  position: absolute;
+  width: 13vw;
+  height: 11vh;
+  right: 10px;
+  top: 15px;
+  transition: width 1.5s ease, height 1.5s ease;
+}
+nav {
+  padding-top: 3.5rem;
+  height: 100%;
+  transition: padding-top 1.5s ease;
+}
+
+/**/
+ul {
+  list-style: none;
+}
+
+li {
+  text-align: center;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  padding-bottom: 3rem;
+  height: 100%;
+  width: 3rem;
+
+  display: inline;
+}
+
+a {
+  font-size: 3rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #aa560d;
+  font-family: 'League Spartan', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  transition: color 2s;
+}
+
+a:hover {
+  color: #dfff29;
+}
+
+/*SUBMENU*/
+
+#subMenu {
+  list-style: none;
+  width: 3rem;
+  height: 3rem;
+  margin-top: 2rem;
+  position: absolute;
+
+  visibility: hidden;
+
+  opacity: 0;
+  transition: visibility 0.5s, opacity 0.5s;
+  top: 6rem;
+  right: 53rem;
+  transition: top 1.5s ease;
+}
+#elementoSubMenu {
+  display: block;
+  font-size: 0.5rem;
+  text-align: left;
+  background-color: #709c59;
+  width: 18rem;
+}
+#enlaceSubMenu {
+  font-size: 1.5rem;
+}
+#pestanasubmenu:hover > ul {
+  visibility: visible;
+  opacity: 1;
+}
+#pestanasubmenu {
+  width: 1rem;
+}
+
+/*NAV*/
+/*<<-HOME-->>*/
+/*<<-INSTALACIONES-->>*/
+#instalacion {
+  height: 1332px;
+}
+/*Columna central*/
+#cabezeraInstalaciones {
+  writing-mode: vertical-lr;
+  text-align: center;
+  height: 100%;
+  font-weight: regular;
+  font-size: 1.5rem;
+  font-family: 'League Spartan', serif;
+  letter-spacing: 2rem;
+  margin: auto;
+}
+/*Columna central*/
+/*Maquetacion 3 columnas*/
+#contenedori {
+  margin: 169px auto 100px auto;
+  width: 80%;
+  height: 80%;
+
+  overflow: hidden;
+}
+#columna1 {
+  float: left;
+  height: 100%;
+  width: 47.5%;
+}
+#columna2 {
+  border-radius: 1rem;
+  float: left;
+  height: 100%;
+  width: 5%;
+  background-color: #8bb973;
+}
+#columna3 {
+  float: left;
+  height: 100%;
+  width: 47.5%;
+}
+
+/*Maquetacion 3 columnas*/
+/*Imagenes columnas*/
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2rem;
+
+  border: 0.15rem solid #8bb973;
+}
+
+.img2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2rem;
+  border: 0.15rem solid #8bb973;
+  border-radius: 1.5rem 3rem;
+}
+.img2-2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2rem;
+  border: 0.15rem solid #8bb973;
+
+  border-radius: 3rem 1.5rem;
+}
+
+.mq1 {
+  margin-left: auto;
+  margin-right: auto;
+
+  width: 80%;
+  height: 40%;
+}
+
+.mq1-2 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 29%;
+  width: 80%;
+  height: 40%;
+}
+
+.mq2 {
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  height: 290px;
+}
+
+.mq2-2 {
+  margin-top: 13%;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  height: 290px;
+}
+
+.mq2-3 {
+  margin-top: 13.5%;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  height: 290px;
+}
+/*Imagenes columnas*/
+/*<<-INSTALACIONES-->>*/
+
+/*Parallax*/
+#paralax {
+  overflow: hidden;
+  margin-top: -64px;
+  margin-bottom: 148px;
+  background-image: url(/imagesdiseño/parallax.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  background-attachment: fixed;
+}
+
+/*Parallax*/
+
+/*<<-SERVICIOS-->>*/
+#servicios {
+  height: 1362px;
+}
+/*Contenedores*/
+.contenedors {
+  margin: 169px auto 100px auto;
+  width: 80%;
+  height: 60%;
+  background-color: #8bb973;
+  border-radius: 2rem 6rem;
+  padding-top: 0.5%;
+  padding-bottom: 0.5%;
+  overflow: hidden;
+  font-weight: regular;
+  font-size: 3.5rem;
+  font-family: 'League Spartan', serif;
+  border: 0.5rem solid #709c59;
+}
+
+#contenedorMusculacion {
+  display: none;
+}
+#contenedorClases {
+  display: none;
+}
+#contenedorBoxeo {
+  display: none;
+}
+#contenedorCrossFit {
+  display: none;
+}
+#pestanaservicio {
+  margin: -20px auto 218px auto;
+  height: 15%;
+  width: 80%;
+  background-color: #8bb973;
+  border-radius: 1.5rem 6rem 2rem 6rem;
+  font-weight: regular;
+  font-size: 1rem;
+  font-family: 'League Spartan', serif;
+  border: 0.5rem solid #709c59;
+}
+
+/*Contenedores*/
+
+/*Filas*/
+.filas {
+  height: 33.3%;
+  overflow: hidden;
+}
+/*Filas*/
+
+/*Imgs*/
+.imgServicios {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 2rem 6rem;
+  background-color: #fff;
+
+  border: 0.5rem solid #709c59;
+}
+.imgServicios2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6rem 2rem;
+
+  border: 0.5rem solid #709c59;
+}
+.mq3:hover,
+.mq3-2:hover {
+  animation: meneito 5s ease 0s infinite normal none;
+}
+
+.mq3 {
+  height: 70%;
+  margin-top: 2%;
+  margin-left: 2%;
+  width: 47.5%;
+  transition: animation 2s;
+  float: left;
+}
+.mq3-2 {
+  float: right;
+  height: 70%;
+  margin-right: 2%;
+  width: 47.5%;
+  transition: animation 2s;
+  margin-top: 0.5rem;
+}
+/*Imgs*/
+/*Contenedores servicio*/
+.descripcionproducto {
+  float: right;
+  height: 70%;
+  margin-top: 2%;
+  margin-right: 2%;
+  width: 47.5%;
+
+  text-align: center;
+}
+
+.descripcionproducto > p {
+  padding-top: 4%;
+}
+.descripcionproductol {
+  height: 70%;
+  margin-top: 2%;
+  margin-left: 2%;
+  width: 47.5%;
+
+  text-align: center;
+}
+.descripcionproductol > p {
+  padding-top: 4%;
+}
+.precio {
+  font-size: 1.5rem;
+  color: #557544;
+}
+/*Contenedores servicio*/
+/*Pestaña servicio*/
+.enlaceservicio {
+  width: 100%;
+  height: 100%;
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #0c4e11;
+  font-family: 'League Spartan', serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  transition: color 2s, font-size 2s;
+  cursor: pointer;
+}
+.enlaceservicio:hover {
+  font-size: 3rem;
+
+  color: #070706;
+}
+
+.seleccionservicio {
+  height: 100%;
+  padding-top: 5rem;
+  padding-left: 3rem;
+  border-radius: 1.5rem 6rem 2rem 6rem;
+}
+.elementosservicios {
+  height: 100%;
+  width: auto;
+  transition: background-color 2s;
+}
+
+.pestanaOn {
+  border-bottom: dashed #dfff29 0.25rem;
+}
+
+/*Pestaña servicio*/
+/*<<-SERVICIOS-->>*/
+
+/*<<-CONTACTO-->>*/
+
+/*Maquetacion contacto*/
+#contacto {
+  height: 887px;
+  background-image: linear-gradient(#aa560d7b, #aa560d7b),
+    url(/imagesdiseño/imagenparacontacto.png);
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.columnac {
+  height: 75%;
+  width: 47.5%;
+  float: left;
+}
+.columnac2 {
+  float: right;
+  height: 40%;
+  width: 52.5%;
+}
+
+/*Maquetacion contacto*/
+
+/*Localizacion*/
+iframe {
+  margin-left: 28%;
+  margin-top: 14%;
+}
+/*Localizacion*/
+
+.textodescrp {
+  height: 45%;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.8rem;
+  font-family: 'League Spartan', serif;
+  margin-top: 13%;
+  margin-right: 2%;
+  padding: 3%;
+  background-color: #8bb973;
+  position: relative;
+  right: 10%;
+}
+
+/*Formulario*/
+form {
+  height: 30%;
+}
+
+.elementolista {
+  display: block;
+  text-align: left;
+  font-size: 1.8rem;
+  font-family: 'League Spartan', serif;
+  padding-left: 5rem;
+  padding-right: 3rem;
+  height: 7vh;
+  width: 20vw;
+  color: #fff;
+}
+#botonF {
+  height: 5vh;
+  width: 10vw;
+  margin-left: 11rem;
+  background-color: #8bb973;
+  font-size: 1.8rem;
+  font-family: 'League Spartan', serif;
+  border: 2px solid #333;
+  border-radius: 5rem;
+  cursor: pointer;
+  transform: rotate(-1.5deg);
+  transition-property: outline, background, color;
+  transition-duration: 1s;
+}
+input {
+  font-size: 1.5rem;
+  height: 2.5vh;
+  width: 30vw;
+  background-color: #ebe2e2;
+}
+#botonF:after {
+  content: ' >>>';
+}
+
+#botonF:hover,
+#botonF:focus {
+  outline: none;
+  background: #557544;
+  color: #fff;
+}
+
+/*Formulario*/
+
+/*<<-CONTACTO-->>*/
+
+/*<<-FOOTER-->>*/
+
+/*Maquetacion footer*/
+#footer {
+  margin-top: -5%;
+  width: 100%;
+
+  height: 15vh;
+  background: #709c59;
+}
+
+#footer > article {
+  margin-left: auto;
+  margin-right: auto;
+  width: 40vw;
+  text-align: center;
+}
+
+/*Maquetacion footer*/
+
+/*Imagenes logofooter*/
+.logofooter {
+  margin-top: 3%;
+  object-fit: contain;
+  width: 7vw;
+  height: 9vh;
+}
+/*Imagenes logofooter*/
+/*<<-FOOTER-->>*/
+
+/*Modal Bienvenida*/
+#modalB {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ebe2e252;
+  position: fixed;
+  top: 0;
+  z-index: 5;
+
+  display: none;
+}
+
+#modalBox {
+  background-color: #aa560d;
+  width: 80%;
+  height: 80%;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 5%;
+}
+#modalBox > h1 {
+  text-align: center;
+  margin-top: 12rem;
+  font-size: 4rem;
+  font-weight: 900;
+  font-family: 'Inter', serif;
+  font-style: normal;
+}
+
+#modalBox > button {
+  text-align: center;
+  width: 50%;
+  height: 8vh;
+  margin-top: 10rem;
+  margin-left: 24rem;
+  margin-right: auto;
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: 'Inter', serif;
+  font-style: normal;
+  border: 2px solid #333;
+  border-radius: 5rem;
+  cursor: pointer;
+  background-color: #709c59;
+  transition-property: background-color, font-size;
+  transition-duration: 2s;
+}
+
+#modalBox > button:hover {
+  background-color: #557544;
+  font-size: 10rem;
+}
+/*Modal Formulario*/
+#modalF {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ebe2e252;
+  position: fixed;
+  top: 0;
+  z-index: 5;
+
+  display: none;
+}
+
+#modalBoxF {
+  background-color: #aa560d;
+  width: 80%;
+  height: 80%;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 5%;
+}
+#modalBoxF > h1 {
+  text-align: center;
+  margin-top: 12rem;
+  font-size: 4rem;
+  font-weight: 900;
+  font-family: 'Inter', serif;
+  font-style: normal;
+}
+#modalBoxF > p {
+  height: 10%;
+  text-align: center;
+  margin-top: 4rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  font-size: 2rem;
+  font-weight: 300;
+  font-family: 'League Spartan', serif;
+  font-style: normal;
+}
+
+#modalBoxF > button {
+  text-align: center;
+  width: 50%;
+  height: 8vh;
+  margin-top: 10rem;
+  margin-left: 24rem;
+  margin-right: auto;
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: 'Inter', serif;
+  font-style: normal;
+  border: 2px solid #333;
+  border-radius: 5rem;
+  cursor: pointer;
+  background-color: #709c59;
+  transition-property: background-color, font-size;
+  transition-duration: 2s;
+}
+
+#modalBoxF > button:hover {
+  background-color: #557544;
+  font-size: 8rem;
+}
+/*LightBox*/
+
+#modalL {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ebe2e252;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+
+  display: none;
+}
+
+#lightbox {
+  background-color: #709c59;
+  width: 85vw;
+  height: 85vh;
+  border: solid #0c4e11 1.5rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 65%/30%;
+  z-index: 2;
+}
+#botonizq {
+  width: 10vw;
+  height: 10vh;
+  position: absolute;
+  top: 45%;
+  left: 3%;
+  z-index: 2;
+  background-color: #0c4e11;
+  border: solid #709c59 1.5rem;
+
+  border-radius: 65%/35%;
+  transition: all 4s;
+}
+#botonizq:hover {
+  background-color: #dfff29;
+  width: 15vw;
+  height: 15vh;
+  border-radius: 85rem/20rem 45%/60%;
+}
+#botondch:hover {
+  background-color: #dfff29;
+  width: 15vw;
+  height: 15vh;
+  border-radius: 85rem/20rem 45%/60%;
+}
+#botondch {
+  width: 10vw;
+  height: 10vh;
+  position: absolute;
+  top: 45%;
+  right: 3%;
+  z-index: 2;
+  background-color: #0c4e11;
+  border: solid #709c59 1.5rem;
+  border-radius: 65%/35%;
+  z-index: 2;
+  transition: all 4s;
+}
+
+#botoncerrar {
+  width: 8vw;
+  height: 12vh;
+  position: absolute;
+  top: 15%;
+  right: 6.5%;
+  z-index: 2;
+  background-color: #0c4e11;
+  border: solid #709c59 1.5rem;
+  border-radius: 50%;
+
+  transition: all 4s;
+}
+#botoncerrar:hover {
+  background-color: #dfff29;
+
+  border-radius: 85rem/20rem 45%/60%;
+}
+.fa-x {
+  margin-top: 1rem;
+}
+i {
+  width: 100%;
+  height: 100%;
+  margin-top: 2.5%;
+
+  text-align: center;
+  font-size: 2rem;
+  color: #709c59;
+  transition: font-size 4s, color 4s;
+}
+i:hover {
+  font-size: 6rem;
+  color: #0c4e11;
+}
+
+.imgLB {
+  margin-left: 12rem;
+  margin-right: 8rem;
+  margin-top: 3.2rem;
+  width: 60vw;
+  height: 65vh;
+  object-fit: cover;
+  z-index: 5;
+  border: 5.5rem solid #8bb973;
+  border-radius: 65%/30%;
+}
+
+/*Acordeon*/
+
+.accordion {
+  overflow: hidden;
+  background-color: #709c59;
+  color: #0c4e11;
+  cursor: pointer;
+  padding: 1rem;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+
+  font-size: 2rem;
+
+  font-family: 'League Spartan', serif;
+
+  font-weight: 400;
+  overflow: hidden;
+}
+
+.activeAcordeon,
+.accordion:hover {
+  background-color: #dfff29;
+  overflow: hidden;
+}
+
+.panel {
+  padding: 0 1rem;
+  background-color: #8bb973;
+  max-height: 0;
+
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  font-size: 2rem;
+
+  font-family: 'League Spartan', serif;
+
+  font-weight: 200;
+}
+
+/*Tooltip*/
+
+/* Tooltip contenedor*/
+.tooltip {
+  position: relative;
+  right: -10px;
+  height: 1.5rem;
+  width: 5.5rem;
+  background-color: #dfff29;
+  border-radius: 25%;
+  text-align: center;
+  padding: 0.5rem;
+  font-family: 'League Spartan', serif;
+
+  border-bottom: 1px dotted black; /* If you want dots under the hoverable text */
+}
+
+/* Tooltip texto */
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 6px;
+
+  /* Posicion del tooltip texto */
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -60px;
+
+  opacity: 0;
+  transition: opacity 0.3s;
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alazano</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/f69788c9a0.js" crossorigin="anonymous"></script>
+    <script  src ="js/script.js" ></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> <!--Defer para cuando los archivos js deben cargarse en un cierto orden es decir, tenemos varios scripts a cargar-->
+  </head><!--async para cuando tenemos varios pero da igual el orden de carga, solo queremos que cargue, con estos atributos carga primero el html y luego los scripts-->
+  <body>
+    <!--HEADER  -->
+    <header id="cabecera">
+      <nav>
+        <ul>
+          <li><a href="#heroimage1">Inicio</a></li>
+          <li><a href="#instalacion">Instalación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li id="pestanasubmenu">
+            <a   href="#servicios">Servicios       </a> 
+                                                          
+              <ul id="subMenu">
+               <li id="elementoSubMenu"><a href="#contenedorTarifa" onclick="seleccionPestanya('contenedorTarifas','a1')" id="enlaceSubMenu">Tarifas</a></li>
+               <li id="elementoSubMenu"><a href="#contenedorMusculacion" onclick="seleccionPestanya('contenedorMusculacion','a2')" id="enlaceSubMenu">Musculación</a></li>
+               <li id="elementoSubMenu"><a href="#contenedorClases" onclick="seleccionPestanya('contenedorClases','a3')" id="enlaceSubMenu">Clases</a></li>
+               <li id="elementoSubMenu"><a href="#contenedorBoxeo" onclick="seleccionPestanya('contenedorBoxeo','a4')" id="enlaceSubMenu">Boxeo</a></li>
+               <li id="elementoSubMenu"><a href="#contenedorCrossFit" onclick="seleccionPestanya('contenedorCrossFit','a5')" id="enlaceSubMenu">Crossfit</a></li>
+              </ul>
+            </li>
+         
+          <li><img id="logo" src="imagesdiseño/logo.png" alt="logo" /></li>
+        </ul>
+      </nav>
+    </header>
+     <!--HEADER  -->
+    <main>
+       <!--HOME PAGE  -->
+      <section id="heroimage1">
+        
+
+        <h1 id="tituloEncabezado">ALAZANO</h1>
+        <h2 id="subtituloEncabezado">SIENTETÉ COMO UN SEMENTAL</h2>
+       
+        
+          
+ 
+
+        <!--Modal bienvenida-->
+        <div id="modalB">
+          <div id="modalBox">
+           <h1>¿CON GANAS DE ENTRENAR?</h1>
+           <button onclick="cerrarMB()">¡Adelante!</button>
+         </div>
+        </div>
+        
+      </section>
+       <!--HOME PAGE  -->
+        <!--GALERIA IMG  -->
+      <section id="instalacion">
+
+        <!--Tooltip-->
+        <div class="tooltip">Posate
+          <span class="tooltiptext">Al clickar las imagenes las veras en grande</span>
+        </div>
+
+
+        <div id="contenedori">
+          <article id="columna1">
+            <div class="mq1 " data-aos="flip-left" ><img class="img select" src="imagesdiseño/crossfit1.jpg" alt="sala de crossfit" onclick="lightBox()"/></div>
+            <div class="mq1-2" data-aos="flip-left"><img  class="img  select" src="imagesdiseño/salaboxeo.jpg" alt="sala de Boxeo" onclick="lightBox()"/></div>
+          </article>
+          <article id="columna2"  data-aos="fade-down"
+          data-aos-easing="linear"
+          data-aos-duration="1500">
+            <h3 id="cabezeraInstalaciones" >INSTALACIONES</h3>
+          </article>
+          <article id="columna3">
+            <div class="mq2 " data-aos="flip-right"><img class="img2  select" src="imagesdiseño/salaaerobic.jpg" alt="sala aerobic" onclick="lightBox()"/></div>
+            <div class="mq2-2" data-aos="flip-right"><video class="img2-2  " src="imagesdiseño/5435339_Coll_wavebreak_People_3840x2160.mp4" controls alt="video crosfit" ></video>
+             </div>
+            <div class="mq2-3" data-aos="flip-right"><img class="img2  select" src="imagesdiseño/salamusculacion.jpg" alt="sala musculacion" onclick="lightBox()"/></div>
+          </article>
+        </div>
+      </section>
+
+      <!--LightBox-->
+
+      <div id="modalL" >
+        <div id="lightbox">
+         
+         
+       </div>
+       <button   id="botonizq" onclick="beforeImg()" ><i class="fa-solid fa-left-long fa-shake"  ></i></button>
+         <button  id="botondch" onclick="nextImg()" ><i class="fa-solid fa-right-long fa-shake"  ></i></button>
+         <button id="botoncerrar" onclick="cerrarLB()" ><i class="fa-solid fa-x"></i></button>
+      </div>
+
+      <!--GALERIA IMG  -->
+
+      <!--IMG PARALAX ENTRE SECCIONES  -->
+      <div id="paralax">
+       
+      </div>
+      
+
+      <!--IMG PARALAX ENTRE SECCIONES  -->
+      <!--SECCION SERVICIOS QUE OFRECE EL GYM  -->
+      <section id="servicios">
+        <div  class="contenedors" id="contenedorTarifas"  data-aos="fade-left"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine">
+          <article class="filas">
+            <div class="mq3">
+              <img class="imgServicios" src="imagesdiseño/caballocorriendo.jpg" alt="caballo desbocado" />
+            </div>
+            <div class="descripcionproducto">
+              <p>Spirit, caballo salvaje</p>
+              <p class="precio">500$/año Acceso a todas las instalaciones</p>
+            </div>
+          </article>
+          <article class="filas">
+            <div class="mq3-2">
+              <img  class="imgServicios2" src="imagesdiseño/caballoAndando.jpg" alt="caballo de pie" />
+            </div>
+            <div class="descripcionproductol">
+              <p>Caballo del prado</p>
+              <p class="precio">400$/año Acceso todas las intalaciones excepto boxeo</p>
+            </div>
+          </article>
+          <article class="filas">
+            <div class="mq3">
+              <img class="imgServicios" src="imagesdiseño/caballoAcosatdo.jpg" alt="caballo acostado" />
+            </div>
+            <div class="descripcionproducto">
+              <p>Caballo Perezoso</p>
+              <p class="precio">300$/año Acceso todas instalaciones excepto boxeo y piscina</p>
+            </div>
+          </article>
+        </div>
+
+      <!--Diferentes pestañas-->
+      <!--Musculacion-->
+      <div class="contenedors" id="contenedorMusculacion" data-aos="fade-right"
+      data-aos-offset="300"
+      data-aos-easing="ease-in-sine">
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/musc01.png"  />
+          </div>
+          <div class="descripcionproducto">
+            <p>GYMRAT</p>
+            <p class="precio">200$ Plan anual</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3-2">
+            <img  class="imgServicios2" src="imagesdiseño/imgpest/musc03.jpg"  />
+          </div>
+          <div class="descripcionproductol">
+            <p>ESPORADICO</p>
+            <p class="precio">3$ dias sueltos</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/musc03.png"  />
+          </div>
+          <div class="descripcionproducto">
+            <p>GYMBRO</p>
+            <p class="precio">30$ Plan mensual</p>
+          </div>
+        </article>
+      </div>
+
+      <!--Clases-->
+      <div class="contenedors " id="contenedorClases" data-aos="fade-right"
+      data-aos-offset="300"
+      data-aos-easing="ease-in-sine">
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/clases01.jpg" />
+          </div>
+          <div class="descripcionproducto">
+            <p>Bodypump</p>
+            <p class="precio">15$ mes completo o 30 todas las clases</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3-2">
+            <img  class="imgServicios2" src="imagesdiseño/imgpest/clases02.jpg"  />
+          </div>
+          <div class="descripcionproductol">
+            <p>Pilates</p>
+            <p class="precio">15$ mes completo o 30 todas las clases</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/clases03.jpg" />
+          </div>
+          <div class="descripcionproducto">
+            <p>Yoga</p>
+            <p class="precio">15$ mes completo o 30 todas las clases</p>
+          </div>
+        </article>
+      </div>
+
+       <!--Boxeo-->
+       <div class="contenedors" id="contenedorBoxeo" data-aos="fade-right"
+       data-aos-offset="300"
+       data-aos-easing="ease-in-sine">
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/boxeo01.jpg"  />
+          </div>
+          <div class="descripcionproducto">
+            <p>Boxeo Profesional</p>
+            <p class="precio">60$/mes</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3-2">
+            <img  class="imgServicios2" src="imagesdiseño/imgpest/boxeo02.jpg" />
+          </div>
+          <div class="descripcionproductol">
+            <p>Boxeo Adultos</p>
+            <p class="precio">30$/mes</p>
+          </div>
+        </article>
+        <article class="filas">
+          <div class="mq3">
+            <img class="imgServicios" src="imagesdiseño/imgpest/boxeo03.jpg"  />
+          </div>
+          <div class="descripcionproducto">
+            <p>Boxeo Infantil</p>
+            <p class="precio">15$/mes</p>
+          </div>
+        </article>
+      </div>
+
+        <!--Crossfit-->
+        <div class="contenedors" id="contenedorCrossFit" data-aos="fade-right"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine">
+          <article class="filas">
+            <div class="mq3">
+              <img class="imgServicios" src="imagesdiseño/imgpest/cross01.jpg"  />
+            </div>
+            <div class="descripcionproducto">
+              <p>Cross Fit outdoor</p>
+              <p class="precio">Incluido con el crossfit excepto que no estes apuntando sería 15$/mes</p>
+            </div>
+          </article>
+          <article class="filas">
+            <div class="mq3-2">
+              <img  class="imgServicios2" src="imagesdiseño/imgpest/cross02.jpg"  />
+            </div>
+            <div class="descripcionproductol">
+              <p>Cross Fit Profesional</p>
+              <p class="precio">35$/mes</p>
+            </div>
+          </article>
+          <article class="filas">
+            <div class="mq3">
+              <img class="imgServicios" src="imagesdiseño/imgpest/cross03.jpg"  />
+            </div>
+            <div class="descripcionproducto">
+              <p>Cross Fit</p>
+              <p class="precio">25$/mes</p>
+            </div>
+          </article>
+        </div>
+
+        <!--PESTANYA SERVICIOS  -->
+        <div id="pestanaservicio" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+          <ul class="seleccionservicio">
+            <li class="elementosservicios ">
+              <a class="enlaceservicio pestanaOn" id="a1"  onclick="seleccionPestanya('contenedorTarifas','a1')">Tarifas</a>
+            </li>
+            <li class="elementosservicios ">
+              <a class="enlaceservicio "  id="a2" onclick="seleccionPestanya('contenedorMusculacion','a2')">Musculacion</a>
+            </li>
+            <li class="elementosservicios ">
+              <a class="enlaceservicio " id="a3" onclick="seleccionPestanya('contenedorClases','a3')">Clases</a>
+            </li>
+            <li class="elementosservicios ">
+              <a class="enlaceservicio " id="a4" onclick="seleccionPestanya('contenedorBoxeo', 'a4')">Boxeo</a>
+            </li>
+            <li class="elementosservicios">
+              <a class="enlaceservicio " id="a5" onclick="seleccionPestanya('contenedorCrossFit', 'a5')">Crossfit</a>
+            </li>
+          </ul>
+        </div>
+         <!--PESTANYA SERVICIOS  -->
+      </section>
+
+      <!--SECCION SERVICIOS QUE OFRECE EL GYM  -->
+       <!--CONTACTO Y LOCALIZACION  -->
+      <section id="contacto">
+      <!--Acordeon -->
+        <button class="accordion">¿¿Por qué entrenar??</button>
+        <div class="panel">
+          <p>Pues porque es lo mejor para tu salud; obvia las razones estéticas, son daños colaterales, lo importante es visitar lo menos posible al médico</p>
+        </div>
+        
+        <button class="accordion">Fórmula para conseguirlo</button>
+        <div class="panel">
+          <p>Esforzarse todos los días, esta es realmente la clave del éxito: <strong>PER ASPERA AD ASTRA</strong></p>
+        </div>
+        
+        <button class="accordion">!¿Quieres una última razón?¡</button>
+        <div class="panel">
+          <p>Anima sana in corpore sano. Sigue esta afirmación como una máxima y sienteté heredero de la cultura mediterránea</p>
+        </div>
+
+        <article class="columnac">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d25393.946136973966!2d-6.259956137329099!3d37.28936794450369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2ses!4v1739712804126!5m2!1ses!2ses"
+            width="448"
+            height="418"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </article>
+        <article class="columnac2">
+          <p class="textodescrp">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non
+            ornare magna, et molestie orci. Cras commodo condimentum enim, ac
+            facilisis dolor porta sit amet. Etiam non diam ornare, commodo nulla
+            et, lacinia orci. Pellentesque gravida auctor velit, sit amet
+            tristique nulla hendrerit quis. Maecenas ut pulvinar nisl, sit amet
+            luctus dolor.
+          </p>
+        </article>
+<!--FORMULARIO  -->
+        <article class="columnac2">
+          <form action="">
+            <ul >
+              <li class="elementolista">
+                <label for="dudas" required >Dudas:</label>
+                <input type="text" name="dudas" id="dudas" />
+              </li>
+              <li class="elementolista">
+                <label for="gmail">Gmail:</label>
+                <input
+                  type="email"
+                  placeholder="Introduce tu correo"
+                  name="gmail"
+                  id="gmail"
+                  required
+                />
+              </li>
+              <li class="elementolista">
+                <button id="botonF"type="submit" onclick="modalFormulario()">Enviar</button>
+              </li>
+            </ul>
+          </form>
+        </article>
+
+        <!--Modal formulario-->
+        <div id="modalF">
+          <div id="modalBoxF">
+           <h1>Sus sugerencias han sido recibidas</h1>
+           <p id="mensajeDudas"> 
+           </p>
+           <button onclick="cerrarMF()">¡PERFECTO!</button>
+         </div>
+        </div>
+        <!--FORMULARIO  -->
+      </section>
+      <!--CONTACTO Y LOCALIZACION  -->
+    </main>
+
+    <!--FOOTER -->
+    <footer id="footer">
+      <article>
+        
+        <a  target="_blank" href="https://www.instagram.com/"><img  class="logofooter" src="imagesdiseño/Instagram_Glyph_Black.png" alt="Instagram"></a>
+      
+     
+      <a target="_blank"  href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%3Flocale%3Des_ES"> <img  class="logofooter" src="imagesdiseño/Facebook_Logo_Primary.png" alt="Facebook"></a>
+    
+      
+      <a target="_blank" href="https://x.com/?lang=es"><img  class="logofooter" src="imagesdiseño/logo-black.png" alt="Twitter"></a>
+    </img>
+      </article>
+    </footer>
+     <!--FOOTER -->
+     <script>
+      AOS.init();
+      lightBoxOn();
+     modalBienvenida(); 
+     setInterval(carrusel,5000);
+     </script>
+  </body>
+  
+</html>
